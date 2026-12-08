@@ -26,7 +26,7 @@ window.SESCINC.ActuationCharts = (function () {
     { id: 'h-cab-15', name: 'Cabeceira 15 (CAB 15)', top: 44.0, left: 12.0, align: 'pin-align-right', keywords: ['CABECEIRA 15', 'CAB.15', 'CAB 15', 'CAB-15'] },
     { id: 'h-cab-33', name: 'Cabeceira 33 (CAB 33)', top: 85.0, left: 60.0, align: 'pin-align-top', keywords: ['CABECEIRA 33', 'CAB.33', 'CAB 33', 'CAB-33'] },
     { id: 'h-patio-militar', name: 'Pátio Militar (FAB / Base Aérea)', top: 78.0, left: 53.0, align: 'pin-align-center', keywords: ['PÁTIO MILITAR', 'PATIO MILITAR', 'MILITAR', 'FAB', 'C-105', 'BASE AÉREA', 'BASE AEREA'] },
-    { id: 'h-patio-lider', name: 'Pátio Líder', top: 27.0, left: 69.0, align: 'pin-align-center', keywords: ['PÁTIO LÍDER', 'PATIO LIDER', 'LÍDER', 'LIDER', 'HANGAR LÍDER'] },
+    { id: 'h-patio-lider', name: 'Pátio Líder', top: 27.0, left: 69.0, align: 'pin-align-center', keywords: ['PÁTIO LÍDER', 'PATIO LIDER', 'HANGAR LÍDER', 'HANGAR LIDER'] },
     { id: 'h-patio-united', name: 'Pátio United / Hangar TAP', top: 26.0, left: 80.0, align: 'pin-align-left', keywords: ['PÁTIO UNITED', 'PATIO UNITED', 'UNITED', 'TAP', 'HANGAR UNITED', 'HANGAR'] },
     { id: 'h-patio-1', name: 'Pátio 1 (TPS 1)', top: 50.0, left: 28.0, align: 'pin-align-center', keywords: ['PÁTIO 1', 'PATIO 1', 'PÁTIO 01', 'PATIO 01', 'TPS 1', 'TPS1', 'TERMINAL 1'] },
     { id: 'h-patio-3', name: 'Pátio 3 (Píer Sul)', top: 65.0, left: 49.0, align: 'pin-align-center', keywords: ['PÁTIO 3', 'PATIO 3', 'PÁTIO 03', 'PATIO 03', 'PÍER SUL', 'PIER SUL', 'PÍER', 'FINGERS'] },
@@ -431,7 +431,7 @@ window.SESCINC.ActuationCharts = (function () {
           datasets: [{
             label: 'Acionamentos',
             data: values,
-            backgroundColor: typeColors.slice(0, labels.length),
+            backgroundColor: labels.map((_, i) => typeColors[i % typeColors.length]),
             borderWidth: 2,
             borderColor: isDark ? '#1e293b' : '#ffffff',
             borderRadius: chartType === 'bar' ? 6 : 0

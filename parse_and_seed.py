@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 SESCINC SBGL Dashboard — Complete Seed Data Generator
-Parses ALL Excel spreadsheets (Janeiro-Outubro) and generates updated seed-data.js
+Parses ALL Excel spreadsheets (Janeiro-Novembro) and generates updated seed-data.js
 with proper 'mes' field on ALL records to avoid duplication.
 """
 import openpyxl
@@ -890,11 +890,13 @@ def parse_actuation_file(filepath, sheet_name, is_second_sem=False, prefix='ACT'
         full_txt = f'{desc} {acoes} {val_local or ""}'.upper()
 
         # Standardize types
-        if any(k in tipo_raw.upper() for k in ['DERRAMAMENTO DE COMBUSTÍVEL', 'DERRAMAMENTO DE COMBUSTIVEL']):
+        if any(k in tipo_raw.upper() for k in ['DERRAMAMENTO DE COMBUSTÍVEL', 'DERRAMAMENTO DE COMBUSTIVEL', 'DERRAMANENTO DE COMBUSTÍVEL', 'DERRAMANENTO DE COMBUSTIVEL']):
             tipo_std = 'Derramamento de Combustível'
         elif any(k in tipo_raw.upper() for k in ['DERRAMAMENTO DE ÓLEO', 'DERRAMAMENTO DE OLEO', 'VAZAMENTO DE ÓLEO', 'VAZAMENTO DE OLEO', 'DERRAMAMENTO DE FLUÍDO', 'DERRAMAMENTO DE FLUIDO']) or \
              (tipo_raw.upper() == 'OUTROS' and any(k in full_txt for k in ['DERRAMAMENTO DE FLUÍDO', 'DERRAMAMENTO DE FLUIDO', 'VAZAMENTO DE FLUÍDO', 'VAZAMENTO DE FLUIDO', 'FLUÍDO HIDRÁULICO', 'FLUIDO HIDRAULICO', 'VAZAMENTO DE ÓLEO', 'VAZAMENTO DE OLEO'])):
             tipo_std = 'Derramamento de Óleo / Fluído'
+        elif tipo_raw.upper() == 'OUTROS' and any(k in full_txt for k in ['DERRAMAMENTO DE COMBUST', 'DERRAMANENTO DE COMBUST', 'VAZAMENTO DE COMBUST', 'DERRAMAMENTO DE DIESEL', 'VAZAMENTO DE DIESEL']):
+            tipo_std = 'Derramamento de Combustível'
         elif 'PRODUTO QUÍMICO' in tipo_raw.upper() or 'PRODUTO QUIMICO' in tipo_raw.upper() or 'MATERIAL PERIGOSO' in tipo_raw.upper():
             tipo_std = 'Derramamento de Prod. Químico'
         elif any(k in tipo_raw.upper() for k in ['INCÊNDIO EM VEGETAÇÃO', 'INCENDIO EM VEGETACAO', 'FOGO EM VEGETAÇÃO', 'FOGO EM VEGETACAO']):
@@ -905,7 +907,7 @@ def parse_actuation_file(filepath, sheet_name, is_second_sem=False, prefix='ACT'
              (tipo_raw.upper() == 'OUTROS' and 'FUMA' in full_txt and any(k in full_txt for k in ['PUSHBACK', 'EQUIPAMENTO'])):
             tipo_std = 'Incêndio / Pane em Equipamento'
         elif any(k in tipo_raw.upper() for k in ['CAPTURA DE ANIMAL', 'CAPTURA DE FAUNA']) or \
-             (tipo_raw.upper() == 'OUTROS' and any(k in full_txt for k in ['CAPTURA DE FAUNA', 'CAPTURA DE ANIMAL', 'FAUNA SILVESTRE'])):
+             (tipo_raw.upper() == 'OUTROS' and any(k in full_txt for k in ['CAPTURA DE FAUNA', 'CAPTURA DE ANIMAL', 'FAUNA SILVESTRE', 'AVISTAMENTO DE FAUNA'])):
             tipo_std = 'Captura de Fauna / Animal'
         elif 'EMERGÊNCIA AERONÁUTICA' in tipo_raw.upper() or 'EMERGENCIA AERONAUTICA' in tipo_raw.upper():
             tipo_std = 'Emergência Aeronáutica'
@@ -921,6 +923,8 @@ def parse_actuation_file(filepath, sheet_name, is_second_sem=False, prefix='ACT'
             tipo_std = 'Simulado de Emergência'
         elif any(k in tipo_raw.upper() for k in ['BALOEIRO', 'PIPA', 'BALÃO', 'BALAO']):
             tipo_std = 'Risco Baloeiro / Pipa'
+        elif 'AMEAÇA DE BOMBA' in tipo_raw.upper() or 'AMEACA DE BOMBA' in tipo_raw.upper():
+            tipo_std = 'Ameaça de Bomba'
         elif 'MÉDICA' in tipo_raw.upper() or 'MEDICA' in tipo_raw.upper():
             tipo_std = 'Emergência Médica'
         else:
@@ -930,6 +934,10 @@ def parse_actuation_file(filepath, sheet_name, is_second_sem=False, prefix='ACT'
         m_q = re.search(r'QUADRANTE[^\.\;\n]{0,80}?\b([A-Z]{1,2}\-?[0-9]{1,2})\b', full_txt)
         if not m_q:
             m_q = re.search(r'QUADRANTE\s*([A-Z0-9\-]+)', full_txt)
+        if not m_q:
+            m_q = re.search(r'(?:POSIÇÃO|POSICAO)\s+([A-Z]{1,2}\-?[0-9]{1,2})[^\.\;\n]{0,35}MAPA\s+DE\s+GRADE', full_txt)
+        if not m_q:
+            m_q = re.search(r'MAPA\s+DE\s+GRADE\s*[:\-]?\s*([A-Z]{1,2}\-?[0-9]{1,2})\b', full_txt)
         if m_q:
             q_candidate = m_q.group(1).upper()
             if q_candidate not in ['DA', 'DO', 'DE', 'CORRESPONDENTE', 'CONFORME']:
@@ -937,7 +945,7 @@ def parse_actuation_file(filepath, sheet_name, is_second_sem=False, prefix='ACT'
         if not quadrante:
             nato_letters = {
                 'ALFA': 'A', 'ALPHA': 'A', 'BRAVO': 'B', 'CHARLIE': 'C', 'DELTA': 'D',
-                'ECHO': 'E', 'FOXTROT': 'F', 'GOLF': 'G', 'HOTEL': 'H', 'INDIA': 'I',
+                'ECHO': 'E', 'ECKO': 'E', 'FOXTROT': 'F', 'GOLF': 'G', 'HOTEL': 'H', 'INDIA': 'I',
                 'JULIET': 'J', 'JULIETT': 'J', 'KILO': 'K', 'LIMA': 'L', 'MIKE': 'M',
                 'NOVEMBER': 'N', 'OSCAR': 'O', 'PAPA': 'P', 'QUEBEC': 'Q', 'ROMEO': 'R',
                 'SIERRA': 'S', 'TANGO': 'T', 'UNIFORM': 'U', 'VICTOR': 'V', 'WHISKEY': 'W',
@@ -945,7 +953,7 @@ def parse_actuation_file(filepath, sheet_name, is_second_sem=False, prefix='ACT'
             }
             nato_words_re = '|'.join(nato_letters.keys())
             m_nato = re.search(
-                rf'(?:QUADRANTE|MAPA\s+DE\s+GRADE)[^\.\;\n]{{0,80}}?\b({nato_words_re})(?:[\s\-]+({nato_words_re}))?[\s\-]*([0-9]{{1,2}})\b',
+                rf'(?:QUADR(?:ANTE|[IÍ]CULA)|MAPA\s+DE\s+GRADE)[^\.\;\n]{{0,80}}?\b({nato_words_re})(?:[\s\-]+({nato_words_re}))?[\s\-]*([0-9]{{1,2}})\b',
                 full_txt
             )
             if m_nato:
@@ -971,9 +979,9 @@ def parse_actuation_file(filepath, sheet_name, is_second_sem=False, prefix='ACT'
                 location = 'Cabeceira 33'
             elif 'PÁTIO 01' in loc_str or 'PATIO 01' in loc_str or 'PÁTIO 1' in loc_str or 'PATIO 1' in loc_str:
                 location = 'Pátio 1'
-            elif 'PÁTIO 02' in loc_str or 'PATIO 02' in loc_str or 'PÁTIO 2' in loc_str or 'PATIO 2' in loc_str:
+            elif 'PÁTIO 02' in loc_str or 'PATIO 02' in loc_str or 'PÁTIO 2' in loc_str or 'PATIO 2' in loc_str or 'TERMINAL 2' in loc_str:
                 location = 'Pátio 2'
-            elif 'PÁTIO 03' in loc_str or 'PATIO 03' in loc_str or 'PÁTIO 3' in loc_str or 'PATIO 3' in loc_str:
+            elif 'PÁTIO 03' in loc_str or 'PATIO 03' in loc_str or 'PÁTIO 3' in loc_str or 'PATIO 3' in loc_str or 'PIER SUL' in loc_str or 'PÍER SUL' in loc_str or 'EE41' in loc_str:
                 location = 'Pátio 3'
             elif 'PÁTIO 5' in loc_str or 'PATIO 5' in loc_str or 'PÁTIO 05' in loc_str or 'PATIO 05' in loc_str:
                 location = 'Pátio 5'
@@ -988,6 +996,10 @@ def parse_actuation_file(filepath, sheet_name, is_second_sem=False, prefix='ACT'
                     location = 'TECA Exportação'
                 else:
                     location = 'Área de Cargas TECA'
+            elif 'PORTÃO DE APOIO' in loc_str or 'PORTAO DE APOIO' in loc_str:
+                location = 'Portão de Apoio (PA)'
+            elif 'VIADUTO V4' in loc_str:
+                location = 'Viaduto V4'
             elif 'CEMITÉRIO' in loc_str or 'CEMITERIO' in loc_str or 'N-13' in loc_str or 'N13' in loc_str:
                 location = 'Sistema 10-28'
 
@@ -996,13 +1008,21 @@ def parse_actuation_file(filepath, sheet_name, is_second_sem=False, prefix='ACT'
                 location = 'Sistema 10-28'
             elif 'SISTEMA 15-30' in full_txt or 'SISTEMA 15/30' in full_txt or 'SISTEMA 15-33' in full_txt or '15X33' in full_txt:
                 location = 'Sistema 15-30'
-            elif 'CABECEIRA 28' in full_txt or ('28' in full_txt and 'CABECEIRA' in full_txt):
-                location = 'Cabeceira 28'
-            elif 'CABECEIRA 15' in full_txt or ('15' in full_txt and 'CABECEIRA' in full_txt):
-                location = 'Cabeceira 15'
-            elif 'CABECEIRA 10' in full_txt or ('10' in full_txt and 'CABECEIRA' in full_txt):
+            elif 'CABECEIRA 10' in full_txt:
                 location = 'Cabeceira 10'
-            elif 'CABECEIRA 33' in full_txt or ('33' in full_txt and 'CABECEIRA' in full_txt):
+            elif 'CABECEIRA 15' in full_txt:
+                location = 'Cabeceira 15'
+            elif 'CABECEIRA 28' in full_txt:
+                location = 'Cabeceira 28'
+            elif 'CABECEIRA 33' in full_txt:
+                location = 'Cabeceira 33'
+            elif '28' in full_txt and 'CABECEIRA' in full_txt:
+                location = 'Cabeceira 28'
+            elif '15' in full_txt and 'CABECEIRA' in full_txt:
+                location = 'Cabeceira 15'
+            elif '10' in full_txt and 'CABECEIRA' in full_txt:
+                location = 'Cabeceira 10'
+            elif '33' in full_txt and 'CABECEIRA' in full_txt:
                 location = 'Cabeceira 33'
             elif 'PÁTIO MILITAR' in full_txt or 'PATIO MILITAR' in full_txt:
                 location = 'Pátio Militar'
@@ -1044,7 +1064,7 @@ def parse_actuation_file(filepath, sheet_name, is_second_sem=False, prefix='ACT'
             ('FAÍSCA LÍDER', ['FAÍSCA LÍDER', 'FAISCA LIDER', 'FAISCA LÍDER'])
         ]
         for v_name, aliases in vehicle_patterns:
-            if any(a in full_txt for a in aliases):
+            if any(re.search(rf'(?<![A-Z0-9]){re.escape(a)}(?![A-Z0-9])', full_txt) if a.startswith('CCI ') and len(a) <= 6 else (a in full_txt) for a in aliases):
                 vehicles.append(v_name)
 
         records.append({
@@ -1083,6 +1103,11 @@ def parse_actuation():
     if os.path.exists(novembr_dir):
         f2_outubro = next((os.path.join(novembr_dir, f) for f in os.listdir(novembr_dir)
                            if 'ATUA' in unicodedata.normalize('NFC', f).upper() and f.endswith('.xlsx') and not f.startswith('~')), None)
+    novembro_dir = os.path.join(BASE_DIR, 'novembro')
+    f2_novembro = None
+    if os.path.exists(novembro_dir):
+        f2_novembro = next((os.path.join(novembro_dir, f) for f in os.listdir(novembro_dir)
+                            if 'ATUA' in unicodedata.normalize('NFC', f).upper() and f.endswith('.xlsx') and not f.startswith('~')), None)
 
     f2 = f2_novo if os.path.exists(f2_novo) else f2_old
 
@@ -1091,8 +1116,9 @@ def parse_actuation():
     recs3 = parse_actuation_file(f2_agosto, '2° SEMESTRE 2026', is_second_sem=True, prefix='ACT-AGO') if f2_agosto else []
     recs4 = parse_actuation_file(f2_setembro, '2° SEMESTRE 2026', is_second_sem=True, prefix='ACT-SET') if f2_setembro else []
     recs5 = parse_actuation_file(f2_outubro, '2° SEMESTRE 2026', is_second_sem=True, prefix='ACT-OUT') if f2_outubro else []
+    recs6 = parse_actuation_file(f2_novembro, '2° SEMESTRE 2026', is_second_sem=True, prefix='ACT-NOV') if f2_novembro else []
 
-    return recs1 + recs2 + recs3 + recs4 + recs5
+    return recs1 + recs2 + recs3 + recs4 + recs5 + recs6
 
 
 def main():
@@ -1179,6 +1205,17 @@ def main():
             records = parse_taf_file(outubro_taf, 'Outubro')
             all_taf_records.extend(records)
             print(f'    -> {len(records)} records for Outubro')
+
+    # ── 2f. Parse TAF file from novembro (Novembro 2026) ──
+    novembro_dir = os.path.join(BASE_DIR, 'novembro')
+    if os.path.exists(novembro_dir):
+        novembro_taf = next((os.path.join(novembro_dir, f) for f in os.listdir(novembro_dir)
+                             if 'TAF' in unicodedata.normalize('NFC', f).upper() and f.endswith('.xlsx') and not f.startswith('~')), None)
+        if novembro_taf:
+            print('\n=== Parsing TAF Novembro (novembro) ===')
+            records = parse_taf_file(novembro_taf, 'Novembro')
+            all_taf_records.extend(records)
+            print(f'    -> {len(records)} records for Novembro')
     
     # ── 3. Parse TP-EPR files from planilhas folder (Janeiro-Maio) ──
     print('\n=== Parsing TP-EPR files (planilhas folder) ===')

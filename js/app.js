@@ -233,12 +233,12 @@
   /* ── Data loading ── */
 
   function loadData() {
-    // Check storage version to force re-seed after adding October 2026 & updated TR 2º Semestre data (v16)
+    // Check storage version to force re-seed after adding November 2026 data (v17)
     const dbVersion = localStorage.getItem('sescinc_db_version');
-    if (dbVersion !== '16') {
-      console.log('[App] Local storage outdated. Forcing re-seed to version 16 (official October 2026 data).');
+    if (dbVersion !== '17') {
+      console.log('[App] Local storage outdated. Forcing re-seed to version 17 (official November 2026 data).');
       localStorage.clear();
-      localStorage.setItem('sescinc_db_version', '16');
+      localStorage.setItem('sescinc_db_version', '17');
     }
 
     let tafData = loadStorage(STORAGE_KEYS.TAF);
@@ -516,7 +516,7 @@
     const isFloat = String(end).includes('.');
 
     function step(timestamp) {
-      const progress = Math.min((timestamp - startTime) / duration, 1);
+      const progress = Math.max(0, Math.min((timestamp - startTime) / duration, 1));
       // Ease out cubic
       const eased = 1 - Math.pow(1 - progress, 3);
       const current = start + range * eased;
