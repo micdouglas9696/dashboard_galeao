@@ -1320,11 +1320,13 @@ def main():
     # ── 6. Parse TR ──
     print('\n=== Parsing TR ===')
     tr_records = []
+    tr_2s_novembro = os.path.join(novembro_dir, 'DESEMPENHO DA EXECUÇÃO TR 2º SEMESTRE.xlsx')
     tr_2s_novembr = os.path.join(novembr_dir, 'DESEMPENHO DA EXECUÇÃO TR 2º SEMESTRE.xlsx')
     tr_2s_agosto = os.path.join(agosto_dir, 'DESEMPENHO DA EXECUÇÃO TR 2º SEMESTRE.xlsx')
+    tr_2s_source = next((p for p in [tr_2s_novembro, tr_2s_novembr, tr_2s_agosto] if os.path.exists(p)), tr_2s_agosto)
     tr_sources = [
         os.path.join(BASE_DIR, 'DESEMPENHO DA EXECUÇÃO TR.xlsx'),
-        tr_2s_novembr if os.path.exists(tr_2s_novembr) else tr_2s_agosto
+        tr_2s_source
     ]
     for tr_source in tr_sources:
         if os.path.exists(tr_source):

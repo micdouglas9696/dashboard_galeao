@@ -233,12 +233,12 @@
   /* ── Data loading ── */
 
   function loadData() {
-    // Check storage version to force re-seed after adding November 2026 TP-EPR data (v18)
+    // Check storage version to force re-seed after adding November 2026 TR data (v19)
     const dbVersion = localStorage.getItem('sescinc_db_version');
-    if (dbVersion !== '18') {
-      console.log('[App] Local storage outdated. Forcing re-seed to version 18 (official November 2026 TP-EPR data).');
+    if (dbVersion !== '19') {
+      console.log('[App] Local storage outdated. Forcing re-seed to version 19 (official November 2026 TR data).');
       localStorage.clear();
-      localStorage.setItem('sescinc_db_version', '18');
+      localStorage.setItem('sescinc_db_version', '19');
     }
 
     let tafData = loadStorage(STORAGE_KEYS.TAF);

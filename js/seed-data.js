@@ -1,7 +1,7 @@
 /**
  * SESCINC SBGL Dashboard — Seed Data
  * Automatically generated from Excel spreadsheets
- * Generated at: 2026-12-08T16:31:17.662930
+ * Generated at: 2026-12-08T18:02:54.630328
  */
 
 window.SESCINC = window.SESCINC || {};
@@ -13764,7 +13764,7 @@ window.SESCINC.SeedData = {
         "mes": "Novembro"
       }
     ],
-    "uploadedAt": "2026-12-08T19:31:17.658242Z"
+    "uploadedAt": "2026-12-08T21:02:54.627609Z"
   },
   "tpepr": {
     "records": [
@@ -23790,7 +23790,7 @@ window.SESCINC.SeedData = {
         "mes": "Novembro"
       }
     ],
-    "uploadedAt": "2026-12-08T19:31:17.658259Z"
+    "uploadedAt": "2026-12-08T21:02:54.627625Z"
   },
   "tr": {
     "records": [
@@ -24914,6 +24914,19 @@ window.SESCINC.SeedData = {
       },
       {
         "cabeceira": "33",
+        "equipe": "ALFA",
+        "mes": "Novembro",
+        "mesIndex": 10,
+        "cci": "1°CCI",
+        "viaturaCodigo": "F03",
+        "data": "06/11/2026",
+        "observacao": "",
+        "tempoFormatted": "02:58",
+        "tempoSeconds": 178,
+        "status": "ok"
+      },
+      {
+        "cabeceira": "33",
         "equipe": "BRAVO",
         "mes": "Julho",
         "mesIndex": 6,
@@ -25226,6 +25239,19 @@ window.SESCINC.SeedData = {
       },
       {
         "cabeceira": "33",
+        "equipe": "CHARLIE",
+        "mes": "Novembro",
+        "mesIndex": 10,
+        "cci": "1°CCI",
+        "viaturaCodigo": "F03",
+        "data": "04/11/2026",
+        "observacao": "",
+        "tempoFormatted": "03:17",
+        "tempoSeconds": 197,
+        "status": "ok"
+      },
+      {
+        "cabeceira": "33",
         "equipe": "DELTA",
         "mes": "Julho",
         "mesIndex": 6,
@@ -25379,6 +25405,19 @@ window.SESCINC.SeedData = {
         "tempoFormatted": "NR",
         "tempoSeconds": null,
         "status": "nr"
+      },
+      {
+        "cabeceira": "33",
+        "equipe": "DELTA",
+        "mes": "Novembro",
+        "mesIndex": 10,
+        "cci": "1°CCI",
+        "viaturaCodigo": "F03",
+        "data": "05/11/2027",
+        "observacao": "",
+        "tempoFormatted": "03:11",
+        "tempoSeconds": 191,
+        "status": "ok"
       },
       {
         "cabeceira": "10",
@@ -25590,6 +25629,19 @@ window.SESCINC.SeedData = {
       },
       {
         "cabeceira": "10",
+        "equipe": "ALFA",
+        "mes": "Novembro",
+        "mesIndex": 10,
+        "cci": "1°CCI",
+        "viaturaCodigo": "F03",
+        "data": "06/11/2026",
+        "observacao": "",
+        "tempoFormatted": "02:15",
+        "tempoSeconds": 135,
+        "status": "ok"
+      },
+      {
+        "cabeceira": "10",
         "equipe": "BRAVO",
         "mes": "Julho",
         "mesIndex": 6,
@@ -25902,6 +25954,19 @@ window.SESCINC.SeedData = {
       },
       {
         "cabeceira": "10",
+        "equipe": "CHARLIE",
+        "mes": "Novembro",
+        "mesIndex": 10,
+        "cci": "1°CCI",
+        "viaturaCodigo": "F03",
+        "data": "04/11/2026",
+        "observacao": "",
+        "tempoFormatted": "02:05",
+        "tempoSeconds": 125,
+        "status": "ok"
+      },
+      {
+        "cabeceira": "10",
         "equipe": "DELTA",
         "mes": "Julho",
         "mesIndex": 6,
@@ -26055,6 +26120,19 @@ window.SESCINC.SeedData = {
         "tempoFormatted": "NR",
         "tempoSeconds": null,
         "status": "nr"
+      },
+      {
+        "cabeceira": "10",
+        "equipe": "DELTA",
+        "mes": "Novembro",
+        "mesIndex": 10,
+        "cci": "1°CCI",
+        "viaturaCodigo": "F03",
+        "data": "05/11/2026",
+        "observacao": "",
+        "tempoFormatted": "02:19",
+        "tempoSeconds": 139,
+        "status": "ok"
       },
       {
         "cabeceira": "28",
@@ -26263,6 +26341,19 @@ window.SESCINC.SeedData = {
         "tempoFormatted": "NR",
         "tempoSeconds": null,
         "status": "nr"
+      },
+      {
+        "cabeceira": "28",
+        "equipe": "ALFA",
+        "mes": "Novembro",
+        "mesIndex": 10,
+        "cci": "1°CCI",
+        "viaturaCodigo": "F03",
+        "data": "06/11/2026",
+        "observacao": "",
+        "tempoFormatted": "03:01",
+        "tempoSeconds": 181,
+        "status": "ok"
       },
       {
         "cabeceira": "28",
@@ -26578,6 +26669,19 @@ window.SESCINC.SeedData = {
       },
       {
         "cabeceira": "28",
+        "equipe": "CHARLIE",
+        "mes": "Novembro",
+        "mesIndex": 10,
+        "cci": "1°CCI",
+        "viaturaCodigo": "F03",
+        "data": "04/11/2026",
+        "observacao": "",
+        "tempoFormatted": "03:20",
+        "tempoSeconds": 200,
+        "status": "ok"
+      },
+      {
+        "cabeceira": "28",
         "equipe": "DELTA",
         "mes": "Julho",
         "mesIndex": 6,
@@ -26731,9 +26835,22 @@ window.SESCINC.SeedData = {
         "tempoFormatted": "NR",
         "tempoSeconds": null,
         "status": "nr"
+      },
+      {
+        "cabeceira": "28",
+        "equipe": "DELTA",
+        "mes": "Novembro",
+        "mesIndex": 10,
+        "cci": "1°CCI",
+        "viaturaCodigo": "F03",
+        "data": "05/11/2026",
+        "observacao": "",
+        "tempoFormatted": "03:20",
+        "tempoSeconds": 200,
+        "status": "ok"
       }
     ],
-    "uploadedAt": "2026-12-08T19:31:17.658261Z"
+    "uploadedAt": "2026-12-08T21:02:54.627629Z"
   },
   "teorica": {
     "records": [
@@ -56662,7 +56779,7 @@ window.SESCINC.SeedData = {
         "mes": "Setembro"
       }
     ],
-    "uploadedAt": "2026-12-08T19:31:17.658263Z"
+    "uploadedAt": "2026-12-08T21:02:54.627632Z"
   },
   "actuation": {
     "records": [
@@ -58766,6 +58883,6 @@ window.SESCINC.SeedData = {
         ]
       }
     ],
-    "uploadedAt": "2026-12-08T19:31:17.658265Z"
+    "uploadedAt": "2026-12-08T21:02:54.627635Z"
   }
 };
