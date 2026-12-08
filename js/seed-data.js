@@ -1,7 +1,7 @@
 /**
  * SESCINC SBGL Dashboard — Seed Data
  * Automatically generated from Excel spreadsheets
- * Generated at: 2026-12-07T15:52:55.201772
+ * Generated at: 2026-12-08T16:31:17.662930
  */
 
 window.SESCINC = window.SESCINC || {};
@@ -13764,7 +13764,7 @@ window.SESCINC.SeedData = {
         "mes": "Novembro"
       }
     ],
-    "uploadedAt": "2026-12-07T18:52:55.196587Z"
+    "uploadedAt": "2026-12-08T19:31:17.658242Z"
   },
   "tpepr": {
     "records": [
@@ -22754,9 +22754,1043 @@ window.SESCINC.SeedData = {
         "status": "ok",
         "motivo": null,
         "mes": "Outubro"
+      },
+      {
+        "nome": "BRUNO DOS SANTOS LEAL BLAS",
+        "equipe": "ALFA",
+        "funcao": "BA-LR",
+        "tempoSeconds": 50,
+        "tempoFormatted": "00:50",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "RAFAEL RIBEIRO DE SIQUEIRA",
+        "equipe": "ALFA",
+        "funcao": "BA-MC",
+        "tempoSeconds": null,
+        "tempoFormatted": "FÉRIAS",
+        "resultado": "Férias",
+        "status": "ferias",
+        "motivo": "Férias",
+        "mes": "Novembro"
+      },
+      {
+        "nome": "CARLOS ALBERTO BARBOSA DA SILVA",
+        "equipe": "ALFA",
+        "funcao": "BA-MC",
+        "tempoSeconds": 59,
+        "tempoFormatted": "00:59",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "ALESSANDRO CARDOSO DE OLIVEIRA",
+        "equipe": "ALFA",
+        "funcao": "BA2",
+        "tempoSeconds": null,
+        "tempoFormatted": "FÉRIAS",
+        "resultado": "Férias",
+        "status": "ferias",
+        "motivo": "Férias",
+        "mes": "Novembro"
+      },
+      {
+        "nome": "JAMERSON UBIRACY DE ARAÚJO",
+        "equipe": "ALFA",
+        "funcao": "BA2",
+        "tempoSeconds": 58,
+        "tempoFormatted": "00:58",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "ALESSANDRO DA SILVA TEIXEIRA",
+        "equipe": "ALFA",
+        "funcao": "BA2",
+        "tempoSeconds": 51,
+        "tempoFormatted": "00:51",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "LUAN ALVES DOS SANTOS",
+        "equipe": "ALFA",
+        "funcao": "BA2",
+        "tempoSeconds": 54,
+        "tempoFormatted": "00:54",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "RODRIGO FERNANDES JUCÁ E SILVA",
+        "equipe": "ALFA",
+        "funcao": "BA-MC",
+        "tempoSeconds": 57,
+        "tempoFormatted": "00:57",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "MICHELL SOARES DA CONCEIÇÃO",
+        "equipe": "ALFA",
+        "funcao": "BA-MC",
+        "tempoSeconds": 53,
+        "tempoFormatted": "00:53",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "YURE MALLET FONSECA",
+        "equipe": "ALFA",
+        "funcao": "BA2",
+        "tempoSeconds": 57,
+        "tempoFormatted": "00:57",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "DOUGLAS TEIXEIRA ALVES",
+        "equipe": "ALFA",
+        "funcao": "BA2",
+        "tempoSeconds": 68,
+        "tempoFormatted": "01:08",
+        "resultado": "ACOP - B",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "HENRIQUE DE PINNA GOMES BRITTO",
+        "equipe": "ALFA",
+        "funcao": "BA2",
+        "tempoSeconds": 52,
+        "tempoFormatted": "00:52",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "RENATO CARREIRO MARTINS",
+        "equipe": "ALFA",
+        "funcao": "BA2",
+        "tempoSeconds": 49,
+        "tempoFormatted": "00:49",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "PAULO ROBERTO FERNANDES",
+        "equipe": "ALFA",
+        "funcao": "BA-MC",
+        "tempoSeconds": 57,
+        "tempoFormatted": "00:57",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "GESSILDO DA SILVA SOARES",
+        "equipe": "ALFA",
+        "funcao": "BA-MC",
+        "tempoSeconds": 42,
+        "tempoFormatted": "00:42",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "GERSON DA SILVA FERREIRA",
+        "equipe": "ALFA",
+        "funcao": "BA2",
+        "tempoSeconds": 54,
+        "tempoFormatted": "00:54",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "MAICON DOUGLAS FELIX ROCHA",
+        "equipe": "ALFA",
+        "funcao": "BA2",
+        "tempoSeconds": 54,
+        "tempoFormatted": "00:54",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "DANIEL OSÓRIO DE LIMA",
+        "equipe": "ALFA",
+        "funcao": "BA2",
+        "tempoSeconds": 55,
+        "tempoFormatted": "00:55",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "LUCIANO FERREIRA LOPES WANDERLEY",
+        "equipe": "ALFA",
+        "funcao": "BA2",
+        "tempoSeconds": 37,
+        "tempoFormatted": "00:37",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "THALES DOS SANTOS SILVA",
+        "equipe": "ALFA",
+        "funcao": "BA-CE",
+        "tempoSeconds": 54,
+        "tempoFormatted": "00:54",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "LUIZ FERNANDO VIEIRA PEREIRA SILVA",
+        "equipe": "ALFA",
+        "funcao": "BA2",
+        "tempoSeconds": 58,
+        "tempoFormatted": "00:58",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "MAICON NEI DA SILVA ROCHA",
+        "equipe": "ALFA",
+        "funcao": "BA2",
+        "tempoSeconds": 59,
+        "tempoFormatted": "00:59",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "ALAN RICARDO ALMEIDA SA SEVERO",
+        "equipe": "BRAVO",
+        "funcao": "BA2",
+        "tempoSeconds": 58,
+        "tempoFormatted": "00:58",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "ALBERT FERREIRA DA SILVA XARIFA",
+        "equipe": "BRAVO",
+        "funcao": "BA2",
+        "tempoSeconds": 45,
+        "tempoFormatted": "00:45",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "ALEX CORREA SANTANA",
+        "equipe": "BRAVO",
+        "funcao": "BA2",
+        "tempoSeconds": 58,
+        "tempoFormatted": "00:58",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "ELIOMAR AGOSTINHO DA SILVA",
+        "equipe": "BRAVO",
+        "funcao": "BA2",
+        "tempoSeconds": 48,
+        "tempoFormatted": "00:48",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "FABIO JUNIOR SANTOS BARCELLOS",
+        "equipe": "BRAVO",
+        "funcao": "BA2",
+        "tempoSeconds": null,
+        "tempoFormatted": "FÉRIAS",
+        "resultado": "Férias",
+        "status": "ferias",
+        "motivo": "Férias",
+        "mes": "Novembro"
+      },
+      {
+        "nome": "FERNANDO BATISTA DO NASCIMENTO",
+        "equipe": "BRAVO",
+        "funcao": "BA-MC",
+        "tempoSeconds": 53,
+        "tempoFormatted": "00:53",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "KASSIO VIEIRA DE SENNA ALMEIDA",
+        "equipe": "BRAVO",
+        "funcao": "BA2",
+        "tempoSeconds": 54,
+        "tempoFormatted": "00:54",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "LEANDRO MENDES BARBOSA",
+        "equipe": "BRAVO",
+        "funcao": "BA2",
+        "tempoSeconds": 57,
+        "tempoFormatted": "00:57",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "LEANDRO RODRIGUES DA SILVA",
+        "equipe": "BRAVO",
+        "funcao": "BA-MA",
+        "tempoSeconds": 29,
+        "tempoFormatted": "00:29",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "MARCELO LEANDRO DE OLIVEIRA COUTINHO",
+        "equipe": "BRAVO",
+        "funcao": "BA2",
+        "tempoSeconds": 55,
+        "tempoFormatted": "00:55",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "MARCOS VINICIUS SANTOS FIDELIS",
+        "equipe": "BRAVO",
+        "funcao": "BA-MC",
+        "tempoSeconds": 37,
+        "tempoFormatted": "00:37",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "MARCUS VINICIUS ANDRADE DE AVILA",
+        "equipe": "BRAVO",
+        "funcao": "BA-MC",
+        "tempoSeconds": 69,
+        "tempoFormatted": "01:09",
+        "resultado": "ACOP - B",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "MAURÍCIO DE SOUZA OLIVEIRA",
+        "equipe": "BRAVO",
+        "funcao": "BA-RE",
+        "tempoSeconds": 54,
+        "tempoFormatted": "00:54",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "MURILO PEREIRA DE ASSIS",
+        "equipe": "BRAVO",
+        "funcao": "BA2",
+        "tempoSeconds": 56,
+        "tempoFormatted": "00:56",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "PAULO RICARDO RIBEIRO KHATE E BRITO",
+        "equipe": "BRAVO",
+        "funcao": "BA-MC",
+        "tempoSeconds": 51,
+        "tempoFormatted": "00:51",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "RAFAEL LUIZ DE ALMEIDA SOUZA",
+        "equipe": "BRAVO",
+        "funcao": "BA-LR",
+        "tempoSeconds": null,
+        "tempoFormatted": "FÉRIAS",
+        "resultado": "Férias",
+        "status": "ferias",
+        "motivo": "Férias",
+        "mes": "Novembro"
+      },
+      {
+        "nome": "RAMON SIEIA MEDEIROS",
+        "equipe": "BRAVO",
+        "funcao": "BA-CE",
+        "tempoSeconds": 50,
+        "tempoFormatted": "00:50",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "SANDRO RAMOS PRADO",
+        "equipe": "BRAVO",
+        "funcao": "BA2",
+        "tempoSeconds": 72,
+        "tempoFormatted": "01:12",
+        "resultado": "ACOP - B",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "TARICK SEIXAS",
+        "equipe": "BRAVO",
+        "funcao": "BA2",
+        "tempoSeconds": 56,
+        "tempoFormatted": "00:56",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "THIAGO DA SILVA SOUZA",
+        "equipe": "BRAVO",
+        "funcao": "BA2",
+        "tempoSeconds": 58,
+        "tempoFormatted": "00:58",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "YAGO ARINO DA ROCHA",
+        "equipe": "BRAVO",
+        "funcao": "BA2",
+        "tempoSeconds": 59,
+        "tempoFormatted": "00:59",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "WENDEL DE OLIVEIRA SOARES",
+        "equipe": "CHARLIE",
+        "funcao": "BA-CE",
+        "tempoSeconds": 46,
+        "tempoFormatted": "00:46",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "MARCELO BARBOSA DE SOUZA",
+        "equipe": "CHARLIE",
+        "funcao": "BA-LR",
+        "tempoSeconds": 62,
+        "tempoFormatted": "01:02",
+        "resultado": "ACOP - B",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "LEANDRO DA ROCHA SANT’ANNA",
+        "equipe": "CHARLIE",
+        "funcao": "BA-MA",
+        "tempoSeconds": 56,
+        "tempoFormatted": "00:56",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "FABIO DE SOUZA FONSECA",
+        "equipe": "CHARLIE",
+        "funcao": "BA-MC",
+        "tempoSeconds": 44,
+        "tempoFormatted": "00:44",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "RICARDO GOMES MARINHO",
+        "equipe": "CHARLIE",
+        "funcao": "BA2",
+        "tempoSeconds": null,
+        "tempoFormatted": "FÉRIAS",
+        "resultado": "Férias",
+        "status": "ferias",
+        "motivo": "Férias",
+        "mes": "Novembro"
+      },
+      {
+        "nome": "RODRIGO ALVES DE SOUZA",
+        "equipe": "CHARLIE",
+        "funcao": "BA2",
+        "tempoSeconds": 45,
+        "tempoFormatted": "00:45",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "VAGNER DE OLIVEIRA REZENDE",
+        "equipe": "CHARLIE",
+        "funcao": "BA2",
+        "tempoSeconds": 53,
+        "tempoFormatted": "00:53",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "THALES DIEGO SOARES FERREIRA",
+        "equipe": "CHARLIE",
+        "funcao": "BA2",
+        "tempoSeconds": 49,
+        "tempoFormatted": "00:49",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "ROGÉRIO CERVO MOTTA",
+        "equipe": "CHARLIE",
+        "funcao": "BA-MC",
+        "tempoSeconds": 50,
+        "tempoFormatted": "00:50",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "NIELSON DE SOUZA OLIVEIRA",
+        "equipe": "CHARLIE",
+        "funcao": "BA2",
+        "tempoSeconds": 62,
+        "tempoFormatted": "01:02",
+        "resultado": "ACOP - B",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "FLÁVIO EMANOEL SANTOS DE OLIVEIRA",
+        "equipe": "CHARLIE",
+        "funcao": "BA2",
+        "tempoSeconds": 48,
+        "tempoFormatted": "00:48",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "LUCIANO SIQUEIRA DA SILVA",
+        "equipe": "CHARLIE",
+        "funcao": "BA2",
+        "tempoSeconds": 58,
+        "tempoFormatted": "00:58",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "VINÍCIUS DOS SANTOS PIRES",
+        "equipe": "CHARLIE",
+        "funcao": "BA2",
+        "tempoSeconds": 51,
+        "tempoFormatted": "00:51",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "IGOR DA SILVA DO AMARAL",
+        "equipe": "CHARLIE",
+        "funcao": "BA-MC",
+        "tempoSeconds": 54,
+        "tempoFormatted": "00:54",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "SALATIEL DOS SANTOS LUIZ GOULART",
+        "equipe": "CHARLIE",
+        "funcao": "BA2",
+        "tempoSeconds": 53,
+        "tempoFormatted": "00:53",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "SAMUEL GALDINO DE BARCELOS",
+        "equipe": "CHARLIE",
+        "funcao": "BA2",
+        "tempoSeconds": 5,
+        "tempoFormatted": "00:05",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "MARCELO DOMINGOS CARUNCHO",
+        "equipe": "CHARLIE",
+        "funcao": "BA-MC",
+        "tempoSeconds": 80,
+        "tempoFormatted": "01:20",
+        "resultado": "ACOP - B",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "PAULO ROGÉRIO MARQUES MEDEIROS",
+        "equipe": "CHARLIE",
+        "funcao": "BA-MC",
+        "tempoSeconds": 62,
+        "tempoFormatted": "01:02",
+        "resultado": "ACOP - B",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "LEANDRO RICARDO LIMA DE OLIVEIRA",
+        "equipe": "CHARLIE",
+        "funcao": "BA2",
+        "tempoSeconds": 48,
+        "tempoFormatted": "00:48",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "FRANCISCO SIMÃO DE LIMA NETO SÁ",
+        "equipe": "CHARLIE",
+        "funcao": "BA2",
+        "tempoSeconds": 54,
+        "tempoFormatted": "00:54",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "ADRIANO NASSAR VALENÇA",
+        "equipe": "DELTA",
+        "funcao": "BA-CE",
+        "tempoSeconds": 60,
+        "tempoFormatted": "01:00",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "ANDRÉ JORGE DOS SANTOS",
+        "equipe": "DELTA",
+        "funcao": "BA-MC",
+        "tempoSeconds": 60,
+        "tempoFormatted": "01:00",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "JEFERSON DA SILVA LOBO",
+        "equipe": "DELTA",
+        "funcao": "BA-OC",
+        "tempoSeconds": 60,
+        "tempoFormatted": "01:00",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "JOSÉ LUIZ MACHADO PINHEIRO",
+        "equipe": "DELTA",
+        "funcao": "BA-RE",
+        "tempoSeconds": 56,
+        "tempoFormatted": "00:56",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "BRUNO DA SILVA SANTOS",
+        "equipe": "DELTA",
+        "funcao": "BA-RE",
+        "tempoSeconds": 57,
+        "tempoFormatted": "00:57",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "EDSON COELHO DAVID",
+        "equipe": "DELTA",
+        "funcao": "BA2",
+        "tempoSeconds": 60,
+        "tempoFormatted": "01:00",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "DEIVID LOPES",
+        "equipe": "DELTA",
+        "funcao": "BA2",
+        "tempoSeconds": 75,
+        "tempoFormatted": "01:15",
+        "resultado": "ACOP - B",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "LEONARDO MONTEIRO DA SILVA",
+        "equipe": "DELTA",
+        "funcao": "BA2",
+        "tempoSeconds": 55,
+        "tempoFormatted": "00:55",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "LUCAS DIAS DE FARIAS",
+        "equipe": "DELTA",
+        "funcao": "BA-LR",
+        "tempoSeconds": null,
+        "tempoFormatted": "FÉRIAS",
+        "resultado": "Férias",
+        "status": "ferias",
+        "motivo": "Férias",
+        "mes": "Novembro"
+      },
+      {
+        "nome": "MARCUS PAULO DA LUZ OLIVEIRA DA SILVEIRA",
+        "equipe": "DELTA",
+        "funcao": "BA2",
+        "tempoSeconds": 57,
+        "tempoFormatted": "00:57",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "PAULO FERNANDES",
+        "equipe": "DELTA",
+        "funcao": "BA-MC",
+        "tempoSeconds": 58,
+        "tempoFormatted": "00:58",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "RODRIGO OLIVEIRA ALVES",
+        "equipe": "DELTA",
+        "funcao": "BA2",
+        "tempoSeconds": 53,
+        "tempoFormatted": "00:53",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "ROGER PEREIRA DA SILVA BARBOSA OZÓRIO",
+        "equipe": "DELTA",
+        "funcao": "BA-MC",
+        "tempoSeconds": 58,
+        "tempoFormatted": "00:58",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "SERGIO LUIZ DOS SANTOS JUNIOR",
+        "equipe": "DELTA",
+        "funcao": "BA2",
+        "tempoSeconds": 60,
+        "tempoFormatted": "01:00",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "LEANDRO RODRIGO SILVEIRA ROSA",
+        "equipe": "DELTA",
+        "funcao": "BA2",
+        "tempoSeconds": 55,
+        "tempoFormatted": "00:55",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "WESLEY DE CARVALHO CORREA",
+        "equipe": "DELTA",
+        "funcao": "BA-MC",
+        "tempoSeconds": 50,
+        "tempoFormatted": "00:50",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "ANDRÉ MIGUEL MEIRE",
+        "equipe": "DELTA",
+        "funcao": "BA2",
+        "tempoSeconds": 58,
+        "tempoFormatted": "00:58",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "LUAN DE SOUZA MELO E SILVA",
+        "equipe": "DELTA",
+        "funcao": "BA2",
+        "tempoSeconds": 59,
+        "tempoFormatted": "00:59",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "ÉDIPO FERNANDES DA SILVA",
+        "equipe": "DELTA",
+        "funcao": "BA-MC",
+        "tempoSeconds": 59,
+        "tempoFormatted": "00:59",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "THIAGO CRUZ LEITE",
+        "equipe": "DELTA",
+        "funcao": "BA2",
+        "tempoSeconds": 46,
+        "tempoFormatted": "00:46",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "LUIZ FELIPE SOBRAL DO NASCIMENTO",
+        "equipe": "DELTA",
+        "funcao": "BA2",
+        "tempoSeconds": 52,
+        "tempoFormatted": "00:52",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "KLEBER SANTOS DE OLIVEIRA",
+        "equipe": "FOLGUISTA",
+        "funcao": "BA2",
+        "tempoSeconds": 50,
+        "tempoFormatted": "00:50",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "HÉLIO ISMERIM DOS SANTOS",
+        "equipe": "FOLGUISTA",
+        "funcao": "BA-MC",
+        "tempoSeconds": 53,
+        "tempoFormatted": "00:53",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "ÁTILA DE FREITAS NETO",
+        "equipe": "FOLGUISTA",
+        "funcao": "BA2",
+        "tempoSeconds": 59,
+        "tempoFormatted": "00:59",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "JEAN PATRICK NASCIMENTOI LOURENÇO",
+        "equipe": "FOLGUISTA",
+        "funcao": "BA2",
+        "tempoSeconds": 49,
+        "tempoFormatted": "00:49",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "DYLAN BAGARELLI LOUREIRO",
+        "equipe": "FOLGUISTA",
+        "funcao": "BA2",
+        "tempoSeconds": 60,
+        "tempoFormatted": "01:00",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "DANIEL NATAN SIEIA ROCHA",
+        "equipe": "FOLGUISTA",
+        "funcao": "BA2",
+        "tempoSeconds": 44,
+        "tempoFormatted": "00:44",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "MAIKE SAETTA CORREIA DE MEDEIROS LIMA",
+        "equipe": "FOLGUISTA",
+        "funcao": "BA2",
+        "tempoSeconds": 53,
+        "tempoFormatted": "00:53",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "WALTER DA SILVA DEROCI",
+        "equipe": "FOLGUISTA",
+        "funcao": "BA-MC",
+        "tempoSeconds": 60,
+        "tempoFormatted": "01:00",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "CARLOS ALBERTO DOS S. LESSA JUNIOR",
+        "equipe": "FOLGUISTA",
+        "funcao": "BA-MC",
+        "tempoSeconds": 54,
+        "tempoFormatted": "00:54",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
+      },
+      {
+        "nome": "ROBERT DOS SANTOS CUNHA",
+        "equipe": "FOLGUISTA",
+        "funcao": "BA2",
+        "tempoSeconds": 57,
+        "tempoFormatted": "00:57",
+        "resultado": "ACOP - A",
+        "status": "ok",
+        "motivo": null,
+        "mes": "Novembro"
       }
     ],
-    "uploadedAt": "2026-12-07T18:52:55.196593Z"
+    "uploadedAt": "2026-12-08T19:31:17.658259Z"
   },
   "tr": {
     "records": [
@@ -25699,7 +26733,7 @@ window.SESCINC.SeedData = {
         "status": "nr"
       }
     ],
-    "uploadedAt": "2026-12-07T18:52:55.196595Z"
+    "uploadedAt": "2026-12-08T19:31:17.658261Z"
   },
   "teorica": {
     "records": [
@@ -55628,7 +56662,7 @@ window.SESCINC.SeedData = {
         "mes": "Setembro"
       }
     ],
-    "uploadedAt": "2026-12-07T18:52:55.196596Z"
+    "uploadedAt": "2026-12-08T19:31:17.658263Z"
   },
   "actuation": {
     "records": [
@@ -57732,6 +58766,6 @@ window.SESCINC.SeedData = {
         ]
       }
     ],
-    "uploadedAt": "2026-12-07T18:52:55.196598Z"
+    "uploadedAt": "2026-12-08T19:31:17.658265Z"
   }
 };

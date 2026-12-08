@@ -1272,6 +1272,16 @@ def main():
             records = parse_tpepr_file(outubro_tpepr, 'Outubro')
             all_tpepr_records.extend(records)
             print(f'    -> {len(records)} records for Outubro')
+
+    # ── 4f. Parse TP-EPR file from novembro (Novembro 2026) ──
+    if os.path.exists(novembro_dir):
+        novembro_tpepr = next((os.path.join(novembro_dir, f) for f in os.listdir(novembro_dir)
+                               if 'TP-EPR' in unicodedata.normalize('NFC', f).upper() and f.endswith('.xlsx') and not f.startswith('~')), None)
+        if novembro_tpepr:
+            print('\n=== Parsing TP-EPR Novembro (novembro) ===')
+            records = parse_tpepr_file(novembro_tpepr, 'Novembro')
+            all_tpepr_records.extend(records)
+            print(f'    -> {len(records)} records for Novembro')
     
     # ── 5. Deduplication check ──
     print('\n=== Deduplication Check ===')
